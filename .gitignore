@@ -1,0 +1,15 @@
+# Held back: this repository is public, and these are the books and artwork for sale
+*.pdf
+*.zip
+scripts/img/
+books/English/Little-Intelligent-Hearts-Front-Cover.jpg
+
+# Made by the scripts
+scripts/*.html
+scripts/*.png
+scripts/*.log
+__pycache__/
+node_modules/
+
+# Secrets
+.env*
